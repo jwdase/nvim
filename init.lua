@@ -16,6 +16,10 @@ vim.opt.rtp:prepend(lazypath)
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+-- Line numbers
+vim.opt.number = true
+vim.opt.relativenumber = true
+
 -- Setup lazy.nvim
 require("lazy").setup({
   spec = {
@@ -25,3 +29,4 @@ require("lazy").setup({
 
 -- Set colorscheme
 vim.cmd.colorscheme("kanagawa")
+
